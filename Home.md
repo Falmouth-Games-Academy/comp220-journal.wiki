@@ -6,3 +6,6 @@ Welcome to the comp220-journal wiki!
 
 ##Cellular automata for real-time generation of infinite cave levels 
 - http://julian.togelius.com/Johnson2010Cellular.pdf - This is a link to a paper which discusses using generating a cave system. It works by going though a grid system and having 3 states that each square can be floor wall or rock. To define what each space should be it looks at the sections on the grid around it.
+
+##A Brief History of Cellular Automata
+-This paper talks about the history of cellular Automata and explains what it is. I am using it for generating my cave system as I am going to use it by running through a grids x,y and z access. It is good because it talks about the different variants of the system and issues surrounding it.
