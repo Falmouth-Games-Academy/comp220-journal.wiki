@@ -2,41 +2,41 @@
 		
 ##Paper 1
 ###A system for rapid exploration of shader optimization choices
-This paper provides an interesting concept into using human interaction with VR, it proposes that using a hand held want and several 3D TV's that a medical student can be taught about the skin. Its a good approach to learning as its more interactive than a book, and can be used for a wide range of other applications. Though the concept is solid it could have its drawbacks with expenses, this could be lessened with the use of a VR headset. 
+This is an open source project that provides a new shader language and complier to allow rapid exploration of shader optimization options. Being open source means that anyone can contribute as well as the software being free. This kind of software can be incredibly useful when creating shaders as it allows the user to quickly optimize their game for multiple platforms. It also is designed in a way that allows the program to keep up to date with the most current underlying rendering pipeline's, so if a new GPU has been releases the program will continue to work as per usual.
 
 [Web link](http://doi.acm.org/10.1145/2897824.2925923)
  
 
 ##Paper 2
 ###Interactive shader development
-
+As programming becomes more complex and GPU's are in a constant state of evolution, it is very desirable to create software that can aid in keeping up to date. With the newest technology we need to do this without overcompensating the situation. This paper proposes a visual method to creating shaders, like blueprint it is a set of nodes that you connect to create viable algorithms. Unlike blueprint this method is not as optimized, so this paper also goes into a two step optimization process. Placing the generated code in the most optimal positions and a local optimization on the inserted transformations. This could be very useful for those who do not have the technical skill of a programmer but want to create custom shaders of their own.
 
 [Web link](http://doi.acm.org/10.1145/1274940.1274959)
-The concept here is to provide a more effective way to relax in out ever more stressful world. The group utilized a VR headset coupled with an tranquil underwater scene to be used alongside controlled breathing to calm the user. The feedback they received was highly positive and it seems that this could be common place for people when they wish to de-stress. A very practical concept when looking into Human interface design and interactions.
+
 
 ##Paper 3
 ###Shader development at OLM
-A practical application for a VR interface is for a driving simulator which is compared to VR. Driving simulators have been around for many years and even with the advances in technology the method behind these simulators stays the same. Although the main point here is to maximize efficiency and immersion, by reducing latency and increasing quality. The uses these variables in an attempt to reduce simulation sickness which is an issue across most VR interfaces. This is useful in the aiding of all VR technologies as the two points of improvement, 'latency and quality' are always being pushed forward.
+This paper describes the challenges that a development team faced and how they overcome them. This type of paper can be really useful when developing shaders yourself as it contains information on how you could go about doing something while explaining whats happing along the process. This paper specifically covers hair and eye shaders while also warning about the issues that creating such shaders can cause. By doing this it can help the reader to not repeat their mistakes as well as justification on why something should be done in the way presented to them.
 
 [Web link](http://doi.acm.org/10.1145/2818419.2818423)
 
 
 ##Paper 4
 ###Semiautomatic shader code generation for rendering voxelized polygonal models
-An interesting paper, it proposes the use of hands on manipulation device that is placed on a surface os used by the users hand. It states that gloves and be tricky to use so they designed this device with various hand sizes in mind without worrying about which hand to use. This devise is then coupled with a VR hand that you can control to completed various tasks, though the unique property that this device has is the haptic feedback it gives, which can increase immersion and be more comfortable for the user. This ties into the human interfaces and interactions development nicely but providing a physical artifact to aid in the use of VR.
+Here is an example of semiautomatic code generation, it looks into the rendering of voxelized polygonal models. Voxelized rendering means that the scene is reprisented with spatial data opposed to conventional rasterization view. This paper proposes generating code based on a minimal extension of the shading language with a small number of voxelization specific keywords. They call rendering shaders accessing voxel data using their language 'voxel shaders'. The keywords chosen are of an XML-like look, and these words are replaced with full shader code once compiled. This can be very useful for medical purposes as CT scans require voxel information and writing the shader for it with this could make the task easier.
 
 [Web link](http://doi.acm.org/10.1145/1342250.1357026)
 
 
 ##Paper 5
 ###A system for rapid, automatic shader level-of-detail
-This project is a good cause, here they are attempting to use a VR interface to discover the cause and rehabilitate people with mental issues. As stated though its dificult for the section to receive attention and work form the community surrounding VR. This is both due to the political and funding issues coming from this kind of project, this is unfortunate as working towards this kind of medical assistance would benefit humanity as a whole and keep society safe from themselves. Though the time required to look into this method of VR interface would require too much time I would be very interested in conducting further research into this.
+Similar to the other papers this paper proposes a method of creating shader LOD policies for shaders typical of those in modern games using an LOD system. They state that most shader generation software is too slow and can lead to messy code with hours of waiting time for the shaders to be written. So one of their main focuses is on optimization of their system so the user only has to wait moments for the software to work. To do this they used a greedy search algorithm, adding parameter binding time processing capabilities. Their current system uses GLSL, though they want to use a higher shader authoring system.
 
 [Web link](http://doi.acm.org/10.1145/2816795.2818104)
 
 
 ##Paper 6
 ###3D graphics hardware and role of shaders
-This paper shows another use for VR, the study of archeology. The VR headset is used to aid the researchers in their effort to understand our history, a 3D model of digsites and/or temples are created to allow the researchers to study the ruins without worrying about damaging the environment around them. The key here is to allow the archaeologists greater access to both VR and in turn the locations they wish to study. This could be implemented for underwater study also. Doing this would only require reference photos to create a 3D environment for them to explore, without the extra costs of sending people to these locations.
+Pathak describes in this paper, the different methods, languages and terms used in graphics programming. A good place to start for someone looking to engage in the more technical side of 3D or 2D rendering. Many things are covered from a language like GLSL to the hardwares graphics pipeline. This paper is a nice summary that covers the basics that one could refer back to when working on shaders.
 
 [Web link](http://ieeexplore.ieee.org/document/6832355/)
