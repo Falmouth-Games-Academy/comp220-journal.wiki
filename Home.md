@@ -30,3 +30,7 @@ Visually represented the Spring Mass model can be pictured like a spring when pr
 
 ##Tommy Hinks’ Procedural Smoke Particle System with OpenGL 2.0 
 In this report he explores the possibility of a state preserving particle system that takes advantage of a GPU’s power. He discusses that factors such as particle movement is achieved more realistically by adding 3D noise much like Jagjeet Singh Dhaliwal discussed in his water simulation model but this differs because it is applied to each particle. This sounds like a lot of computational power is required but Hinks claimed that the method can be entirely ran on the latest GPU’s of which was very vague because he could mean production cards such as NVidia’s Quadro series that range thousands of pounds or general consumer grade cards like NVidia’s GTX series. This made me question the hardware limitations of exploring these fields & methods.
+
+##Perlin Noise pixel shaders
+In this paper they use Perlin Noise to generate procedural shading for high resolution textures in openGL, the paper also goes into depth about the performance of the procedural shader with different graphics hardware. Having Real-time procedural shading makes videogames richer and more realistic as the modelers can use solid textures to seamlessly simulate sculptures of wood and stone etc. In the paper they have generated the Perlin Noise function as both a CPU and GPU process.
+Link:http://www.csee.umbc.edu/~olano/s2001c24/ch10c.pdf
